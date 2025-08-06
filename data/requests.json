@@ -19,7 +19,7 @@
       "comments": "Please find my attached file.",
       "filename": "IMG20250523144247.jpg",
       "hiddenField": "Hidden Field Value",
-      "checkboxes": ["cb1", "cb3"],
+      "checkboxes[]": ["cb1", "cb3"],
       "radioval": "rd1",
       "multipleselect": ["ms2"],
       "dropdown": "dd2",
