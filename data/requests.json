@@ -5,7 +5,7 @@
       "comments": "Looking forward to the opportunity.",
       "filename": "IMG20250523144247.jpg",
       "hiddenField": "Hidden Field Value",
-      "checkboxes": ["cb3"],
+      "checkboxes[]": ["cb3"],
       "radioval": "rd2",
       "multipleselect": ["ms4"],
       "dropdown": "dd3",

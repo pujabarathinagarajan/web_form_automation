@@ -1,6 +1,6 @@
 import requests
 from bs4 import BeautifulSoup
-from form_submitter.config import FORM_URL, HEADERS
+from config import FORM_URL, HEADERS
 
 def submit_form(data):
     try:
